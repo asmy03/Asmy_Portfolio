@@ -1,0 +1,111 @@
+/* ==== BASIC RESET ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ==== HEADER ==== */
+header {
+  background: #222;
+  color: #fff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+}
+nav {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  color: #00bcd4;
+}
+
+/* ==== HERO ==== */
+.hero {
+  background: linear-gradient(to right, #00bcd4, #2196f3);
+  color: white;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero-content h2 {
+  font-size: 2.5rem;
+}
+.hero-content span {
+  color: #ffeb3b;
+}
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: #2196f3;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ==== SECTIONS ==== */
+section {
+  padding: 60px 10%;
+}
+.about, .projects, .contact {
+  background: #f9f9f9;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 40px;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ==== PROJECTS ==== */
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+.project {
+  background: white;
+  padding: 15px;
+  width: 280px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.project img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* ==== FOOTER ==== */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+}
